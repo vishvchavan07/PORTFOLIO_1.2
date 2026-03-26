@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishv Chavan — Portfolio</title>
+  <meta name="description" content="Vishv Suresh Chavan — B.Tech Computer Engineering student at MIT Academy of Engineering. Web developer, hackathon enthusiast, and problem solver." />
+  <meta name="keywords" content="Vishv Chavan, Portfolio, Web Developer, Computer Engineering, MIT Academy of Engineering" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BG ORBS -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo">VC</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" id="nav-about">About</a></li>
+        <li><a href="#skills" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" id="nav-projects">Projects</a></li>
+        <li><a href="#hackathons" id="nav-hackathons">Hackathons</a></li>
+        <li><a href="#education" id="nav-education">Education</a></li>
+        <li><a href="#contact" id="nav-contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true">
+    <div class="mobile-close" id="mobile-close" role="button" tabindex="0">✕</div>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#hackathons" class="mobile-link">Hackathons</a>
+    <a href="#education" class="mobile-link">Education</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ─── HERO ─── -->
+  <section id="hero">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-text reveal">
+          <div class="intro-badge">👋 Hello World, I'm</div>
+          <h1>Hi, I'm <span class="name-gradient">Vishv</span> <span class="wave">👋</span></h1>
+          <div class="hero-typing-wrap">
+            <span class="typing-text" id="typing-text"></span><span class="cursor"></span>
+          </div>
+          <p class="hero-tagline">Building the future, one line of code at a time.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" id="hero-view-projects">View Projects →</a>
+            <a href="#contact" class="btn btn-outline" id="hero-contact-me">Contact Me</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><span class="hero-stat-num">3</span><div class="hero-stat-label">Hackathons</div></div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat"><span class="hero-stat-num">2+</span><div class="hero-stat-label">Projects</div></div>
+          </div>
+        </div>
+        <div class="hero-photo-wrap reveal" style="transition-delay:0.15s">
+          <div style="position:relative; overflow:visible;">
+            <div style="position:absolute;width:220px;height:220px;background:rgba(26,110,216,0.12);border-radius:50%;filter:blur(60px);top:-30px;right:-30px;z-index:0;pointer-events:none;"></div>
+            <div style="position:absolute;width:160px;height:160px;background:rgba(139,92,246,0.10);border-radius:50%;filter:blur(50px);bottom:-20px;left:-20px;z-index:0;pointer-events:none;"></div>
+            <img src="vishu.png" alt="Vishv Suresh Chavan" style="width: 100%; max-width: 420px; height: auto; object-fit: contain; border-radius: 24px; display: block; position: relative; z-index: 1;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="no-photo" style="display:none">👦🏻</div>
+            <div style="position: absolute; inset: 0; border-radius: 24px; background: linear-gradient(to bottom, transparent 0%, transparent 40%, rgba(240, 244, 255, 0.5) 70%, rgba(240, 244, 255, 1) 100%), linear-gradient(to right, rgba(240, 244, 255, 0.3) 0%, transparent 15%, transparent 85%, rgba(240, 244, 255, 0.3) 100%); pointer-events: none; z-index: 2;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-chevron">↓</div>
+      <span class="scroll-text">Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">About <span>Me</span></h2>
+      <p class="section-subtitle reveal" style="transition-delay:0.1s">A little bit about who I am</p>
+      <div class="glass about-card reveal" style="transition-delay:0.2s">
+        <div class="about-photo">
+          <img src="vishu.png" alt="Vishv Suresh Chavan" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="no-photo" style="display:none">👦🏻</div>
+        </div>
+        <div class="about-text">
+          <p>I'm <strong>Vishv Suresh Chavan</strong>, an 18-year-old B.Tech Computer Engineering student at MIT Academy of Engineering. I'm a passionate beginner in tech, exploring web development, programming, and the exciting world of AI. I believe in learning by building — turning curiosity into real projects.</p>
+          <p>Currently leading initiatives in Google Developer Groups and competing in national hackathons. Every challenge is an opportunity to grow, and every project is a step towards the developer I aspire to be.</p>
+          <div class="about-chips">
+            <span class="chip"><span class="icon">👤</span> Vishv Suresh Chavan</span>
+            <span class="chip"><span class="icon">🎂</span> 18 Years Old</span>
+            <span class="chip"><span class="icon">🏫</span> MIT Academy of Engineering</span>
+            <a href="mailto:vishvcode@gmail.com" class="chip"><span class="icon">📧</span> vishvcode@gmail.com</a>
+            <a href="tel:+918177961229" class="chip"><span class="icon">📞</span> +91 8177961229</a>
+            <a href="https://www.linkedin.com/in/vishvchavan07/" target="_blank" rel="noopener" class="chip"><span class="icon">💼</span> LinkedIn</a>
+            <span class="chip"><span class="icon">📍</span> Pimpri, Maharashtra, India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">My <span>Skillset</span></h2>
+      <p class="section-subtitle reveal" style="transition-delay:0.1s">Technologies I work with &amp; am learning</p>
+
+      <div class="skills-grid">
+        <div class="glass skill-card reveal" data-skill="80">
+          <div class="skill-top"><span class="skill-name">🌐 HTML</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill"></div></div>
+        </div>
+        <div class="glass skill-card reveal" data-skill="60" style="transition-delay:0.05s">
+          <div class="skill-top"><span class="skill-name">🎨 CSS</span><span class="skill-pct">60%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill"></div></div>
+        </div>
+        <div class="glass skill-card reveal" data-skill="70" style="transition-delay:0.10s">
+          <div class="skill-top"><span class="skill-name">⚙️ C Language</span><span class="skill-pct">70%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill"></div></div>
+        </div>
+        <div class="glass skill-card reveal" data-skill="50" style="transition-delay:0.15s">
+          <div class="skill-top"><span class="skill-name">🐍 Python</span><span class="skill-pct">50%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill"></div></div>
+        </div>
+        <div class="glass skill-card reveal" data-skill="40" style="transition-delay:0.20s">
+          <div class="skill-top"><span class="skill-name">🔀 Git &amp; GitHub</span><span class="skill-pct">40%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill"></div></div>
+          <div class="skill-label">Learning</div>
+        </div>
+        <div class="glass skill-card reveal" data-skill="80" style="transition-delay:0.25s">
+          <div class="skill-top"><span class="skill-name">💻 VS Code</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill"></div></div>
+        </div>
+      </div>
+
+      <h3 class="section-title reveal" style="font-size:1.4rem;margin-bottom:20px">Interests</h3>
+      <div class="interests-row reveal" style="transition-delay:0.05s;margin-bottom:52px">
+        <span class="interest-chip">🌐 Web Development</span>
+        <span class="interest-chip">💻 Software Development</span>
+        <span class="interest-chip">🚀 Learning New Technologies</span>
+        <span class="interest-chip">🧩 Problem Solving</span>
+      </div>
+
+      <h3 class="section-title reveal" style="font-size:1.4rem;margin-bottom:20px">Soft Skills</h3>
+      <div class="soft-grid">
+        <div class="glass soft-card reveal"><div class="soft-icon">🗣️</div><div class="soft-name">Communication</div></div>
+        <div class="glass soft-card reveal" style="transition-delay:0.05s"><div class="soft-icon">🧩</div><div class="soft-name">Problem-Solving</div></div>
+        <div class="glass soft-card reveal" style="transition-delay:0.10s"><div class="soft-icon">🧠</div><div class="soft-name">Critical Thinking</div></div>
+        <div class="glass soft-card reveal" style="transition-delay:0.15s"><div class="soft-icon">⏱️</div><div class="soft-name">Time Management</div></div>
+        <div class="glass soft-card reveal" style="transition-delay:0.20s"><div class="soft-icon">🤝</div><div class="soft-name">Teamwork &amp; Collaboration</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">My <span>Projects</span></h2>
+      <p class="section-subtitle reveal" style="transition-delay:0.1s">Things I've built and am proud of</p>
+      <div class="projects-grid">
+
+        <div class="glass project-card reveal">
+          <div class="project-icon">🐍</div>
+          <h3 class="project-title">Calculator (Python)</h3>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Logic</span>
+            <span class="tag">Beginner</span>
+          </div>
+          <p class="project-desc">A command-line calculator built to master fundamental programming concepts — conditionals, loops, and functions. My first real coding project that sparked my love for development.</p>
+          <a href="#" class="project-btn" id="project1-btn">⭐ GitHub</a>
+        </div>
+
+        <div class="glass project-card reveal" style="transition-delay:0.1s">
+          <div class="live-badge"><div class="live-dot"></div>Live</div>
+          <div class="project-icon">🌐</div>
+          <h3 class="project-title">Personal Portfolio Website</h3>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <p class="project-desc">A single-page portfolio website built from scratch to showcase my profile, skills, and projects with glassmorphism design and electric blue aesthetics. You are currently viewing it.</p>
+          <a href="#hero" class="project-btn" id="project2-btn">🔗 You're Here</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── HACKATHONS ─── -->
+  <section id="hackathons" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Hackathon <span>Journey 🏆</span></h2>
+      <p class="section-subtitle reveal" style="transition-delay:0.1s">Competing, learning, and leading in national tech events.</p>
+      <div class="hackathons-grid">
+
+        <div class="glass hack-card reveal">
+          <div class="hack-icon">🏛️</div>
+          <div class="hack-event">AI &amp; Innovation Sprints</div>
+          <h3 class="hack-title">MIT ACSC</h3>
+          <div class="hack-org">MIT All Stars Coding Sprint</div>
+          <div class="hack-theme">Theme: Artificial Intelligence &amp; Innovation</div>
+          <span class="hack-status status-participated">✅ Participated</span>
+        </div>
+
+        <div class="glass hack-card reveal" style="transition-delay:0.1s">
+          <div class="hack-icon">📊</div>
+          <div class="hack-event">Data Science Hackathon</div>
+          <h3 class="hack-title">MITAOE DATATHON</h3>
+          <div class="hack-org">MIT Academy of Engineering</div>
+          <div class="hack-theme">Theme: Data Analysis &amp; Insights</div>
+          <span class="hack-status status-participated">✅ Participated</span>
+        </div>
+
+        <div class="glass hack-card reveal" style="transition-delay:0.2s">
+          <div class="leader-badge">⭐ Team Leader</div>
+          <div class="hack-icon">🌐</div>
+          <div class="hack-event">Solution Challenge</div>
+          <h3 class="hack-title">Google Developer Groups</h3>
+          <div class="hack-org">Google Developer Groups (GDG)</div>
+          <div class="hack-theme">Role: <strong>Team Leader</strong> — Leading the charge!</div>
+          <span class="hack-status status-ongoing">🚀 Ongoing</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─── -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title reveal"><span>Education</span></h2>
+      <p class="section-subtitle reveal" style="transition-delay:0.1s">My academic journey so far</p>
+      <div class="edu-timeline">
+
+        <div class="glass edu-card reveal">
+          <div class="edu-dot"></div>
+          <div class="edu-icon">🏫</div>
+          <div class="edu-degree">10th Standard (SSC)</div>
+          <div class="edu-school">Agasti Vidyalaya, Akole</div>
+          <div class="edu-board">Maharashtra State Board</div>
+          <span class="edu-badge badge-score">🏅 95.60% CGPA</span>
+        </div>
+
+        <div class="glass edu-card reveal" style="transition-delay:0.1s">
+          <div class="edu-dot"></div>
+          <div class="edu-icon">📚</div>
+          <div class="edu-degree">12th Standard (HSC)</div>
+          <div class="edu-school">P.P. Gagangiri Maharaj Vidyalaya, Pimparne, Sangamner</div>
+          <div class="edu-board">Maharashtra State Board</div>
+          <span class="edu-badge badge-score">📊 81.33%</span>
+        </div>
+
+        <div class="glass edu-card reveal" style="transition-delay:0.2s">
+          <div class="edu-dot"></div>
+          <div class="edu-icon">🎓</div>
+          <div class="edu-degree">B.Tech Computer Engineering</div>
+          <div class="edu-school">MIT Academy of Engineering</div>
+          <div class="edu-board">2024 – 2028</div>
+          <span class="edu-badge badge-current">✅ Currently Enrolled</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title reveal">Let's <span>Connect</span></h2>
+      <p class="section-subtitle reveal" style="transition-delay:0.1s">Open to internships, collaborations, and cool projects. Feel free to reach out!</p>
+      <div class="contact-wrap">
+        <div class="contact-info reveal">
+          <a href="mailto:vishvcode@gmail.com" class="glass contact-card">
+            <div class="contact-card-icon">📧</div>
+            <div><div class="contact-card-label">Email</div><div class="contact-card-value">vishvcode@gmail.com</div></div>
+          </a>
+          <a href="tel:+918177961229" class="glass contact-card">
+            <div class="contact-card-icon">📞</div>
+            <div><div class="contact-card-label">Phone</div><div class="contact-card-value">+91 8177961229</div></div>
+          </a>
+          <a href="https://www.linkedin.com/in/vishvchavan07/" target="_blank" rel="noopener" class="glass contact-card">
+            <div class="contact-card-icon">💼</div>
+            <div><div class="contact-card-label">LinkedIn</div><div class="contact-card-value">/in/vishvchavan07</div></div>
+          </a>
+          <div class="glass contact-card">
+            <div class="contact-card-icon">📍</div>
+            <div><div class="contact-card-label">Location</div><div class="contact-card-value">Pimpri, Maharashtra, India</div></div>
+          </div>
+        </div>
+
+        <div class="glass form-card reveal" style="transition-delay:0.15s">
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="form-name">Your Name</label>
+              <input type="text" id="form-name" name="name" placeholder="John Doe" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="form-email">Your Email</label>
+              <input type="email" id="form-email" name="email" placeholder="john@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" name="message" rows="5" placeholder="Hi Vishv, I'd love to collaborate…" required></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="form-submit-btn">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-logo">VC</div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#hackathons">Hackathons</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-socials">
+        <a href="mailto:vishvcode@gmail.com" class="social-icon" aria-label="Email" title="Email">📧</a>
+        <a href="https://www.linkedin.com/in/vishvchavan07/" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn" title="LinkedIn">💼</a>
+        <a href="tel:+918177961229" class="social-icon" aria-label="Phone" title="Phone">📞</a>
+      </div>
+      <p class="footer-copy">© 2026 Vishv Chavan | Learning &amp; Growing Every Day</p>
+    </div>
+  </footer>
+
+  <!-- ─── JAVASCRIPT ─── -->
+  <script src="script.js"></script>
+</body>
+</html>
